@@ -74,8 +74,10 @@ class TestPriorConfig:
         rng = np.random.default_rng(42)
         params = config.sample(rng)
         assert set(params.keys()) == {
-            "generation_time", "population_size",
-            "mutation_rate", "recombination_rate",
+            "generation_time",
+            "population_size",
+            "mutation_rate",
+            "recombination_rate",
         }
         for v in params.values():
             assert isinstance(v, float)

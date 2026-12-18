@@ -34,7 +34,6 @@ def _loreley_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=35_000, metadata=populations[0].asdict()
@@ -77,7 +76,6 @@ def _loreley_middle_rhine_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=35_000, metadata=populations[0].asdict()
@@ -133,7 +131,6 @@ def _rhine_gorge_three_pop():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=35_000, metadata=populations[0].asdict()
@@ -185,7 +182,6 @@ def _loreley_decline():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=35_000, metadata=populations[0].asdict()
@@ -236,7 +232,6 @@ def _loreley_middle_rhine_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=35_000, metadata=populations[0].asdict()
@@ -296,7 +291,6 @@ def _four_rhine_stretches():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=35_000, metadata=populations[0].asdict()
@@ -353,7 +347,6 @@ def _siren_song():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=35_000, metadata=populations[0].asdict()

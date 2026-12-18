@@ -37,7 +37,6 @@ def _bremen_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=88_000, metadata=populations[0].asdict()
@@ -80,7 +79,6 @@ def _bremen_lower_saxony_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=88_000, metadata=populations[0].asdict()
@@ -124,7 +122,6 @@ def _bremen_three_region():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=88_000, metadata=populations[0].asdict()

@@ -38,7 +38,6 @@ def _masurian_lakes_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=32_000, metadata=populations[0].asdict()
@@ -81,7 +80,6 @@ def _masurian_spirding_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=32_000, metadata=populations[0].asdict()
@@ -126,7 +124,6 @@ def _masurian_three_lakes():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=32_000, metadata=populations[0].asdict()

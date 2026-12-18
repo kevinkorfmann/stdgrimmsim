@@ -34,7 +34,6 @@ def _black_forest_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=120_000, metadata=populations[0].asdict()
@@ -77,7 +76,6 @@ def _north_south_forest_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=70_000, metadata=populations[0].asdict()
@@ -132,7 +130,6 @@ def _three_forest_zones():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=70_000, metadata=populations[0].asdict()
@@ -184,7 +181,6 @@ def _forest_expansion():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=120_000,
@@ -234,7 +230,6 @@ def _north_south_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=70_000, metadata=populations[0].asdict()
@@ -293,7 +288,6 @@ def _four_forest_valleys():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=70_000, metadata=populations[0].asdict()
@@ -349,7 +343,6 @@ def _deforestation_recovery():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=120_000, metadata=populations[0].asdict()

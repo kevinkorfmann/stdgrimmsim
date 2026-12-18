@@ -34,7 +34,6 @@ def _cologne_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=3.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=300_000, metadata=populations[0].asdict()
@@ -82,7 +81,6 @@ def _cologne_aachen_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=3.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=300_000, metadata=populations[0].asdict()
@@ -136,7 +134,6 @@ def _three_rhineland_cities():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=3.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=300_000, metadata=populations[0].asdict()
@@ -190,7 +187,6 @@ def _tailors_wife_bottleneck():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=3.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=300_000, metadata=populations[0].asdict()
@@ -242,7 +238,6 @@ def _cologne_aachen_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=3.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=300_000, metadata=populations[0].asdict()
@@ -303,7 +298,6 @@ def _four_rhineland_cities():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=3.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=300_000, metadata=populations[0].asdict()
@@ -363,7 +357,6 @@ def _nocturnal_workshop():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=3.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=300_000, metadata=populations[0].asdict()
@@ -414,7 +407,6 @@ def _cologne_expansion():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=3.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=300_000,

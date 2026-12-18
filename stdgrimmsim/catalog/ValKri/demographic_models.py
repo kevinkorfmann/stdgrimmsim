@@ -34,7 +34,6 @@ def _valhalla_host():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=12_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _valhalla_midgard_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=12_000, metadata=populations[0].asdict()
@@ -133,7 +131,6 @@ def _christianization_decline():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=12_000, metadata=populations[0].asdict()

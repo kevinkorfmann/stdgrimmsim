@@ -19,3 +19,4 @@ test_cache
 !.test/run_cli_test.sh
 !.test/install_and_run.sh
 *.pyc
+*.egg-info/

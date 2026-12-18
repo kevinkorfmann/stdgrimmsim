@@ -32,7 +32,6 @@ def _black_forest_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=80_000, metadata=populations[0].asdict()
@@ -76,7 +75,6 @@ def _harz_black_forest_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=80_000, metadata=populations[0].asdict()
@@ -140,7 +138,6 @@ def _alpine_dwarf_radiation():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=80_000, metadata=populations[0].asdict()
@@ -198,7 +195,6 @@ def _mine_collapse():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=80_000, metadata=populations[0].asdict()
@@ -251,7 +247,6 @@ def _isolation_migration():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=80_000, metadata=populations[0].asdict()
@@ -307,7 +302,6 @@ def _four_mountain_ranges():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=80_000, metadata=populations[0].asdict()
@@ -371,7 +365,6 @@ def _post_glacial_expansion():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=80_000,

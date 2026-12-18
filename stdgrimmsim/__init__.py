@@ -1,4 +1,5 @@
-# Main entry point for stdgrimmsim (fork of stdgrimmsim for Lovecraftian entities)
+# Main entry point for stdgrimmsim, a fork of stdpopsim with a catalog for German
+# folklore and mythology.
 
 __version__ = "undefined"
 try:

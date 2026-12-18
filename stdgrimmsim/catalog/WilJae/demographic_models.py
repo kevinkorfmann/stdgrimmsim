@@ -37,7 +37,6 @@ def _northern_hunt_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.4e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _north_south_hunt_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.4e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()
@@ -138,7 +136,6 @@ def _three_hunt_hosts():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.4e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()
@@ -190,7 +187,6 @@ def _christianization_bottleneck():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.4e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()
@@ -242,7 +238,6 @@ def _north_south_hunt_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.4e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()
@@ -303,7 +298,6 @@ def _four_hunt_regions():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.4e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()
@@ -361,7 +355,6 @@ def _winter_solstice():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.4e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()

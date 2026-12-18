@@ -37,7 +37,6 @@ def _east_prussia_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=180_000, metadata=populations[0].asdict()
@@ -80,7 +79,6 @@ def _east_west_prussia_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=180_000, metadata=populations[0].asdict()
@@ -124,7 +122,6 @@ def _prussia_brandenburg_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=180_000, metadata=populations[0].asdict()

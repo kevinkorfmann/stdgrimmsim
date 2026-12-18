@@ -30,7 +30,6 @@ def _rhine_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=45_000, metadata=populations[0].asdict()
@@ -73,7 +72,6 @@ def _rhine_elbe_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=45_000, metadata=populations[0].asdict()
@@ -126,7 +124,6 @@ def _three_rivers():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=45_000, metadata=populations[0].asdict()
@@ -178,7 +175,6 @@ def _rhine_bottleneck():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=45_000, metadata=populations[0].asdict()
@@ -229,7 +225,6 @@ def _rhine_elbe_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=45_000, metadata=populations[0].asdict()
@@ -287,7 +282,6 @@ def _four_rivers():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=45_000, metadata=populations[0].asdict()
@@ -353,7 +347,6 @@ def _tidal_fluctuation():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=45_000, metadata=populations[0].asdict()

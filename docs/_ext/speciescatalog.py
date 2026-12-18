@@ -100,9 +100,7 @@ def _build_species_rst(species_id):
             lines.append("   :width: 400px")
             lines.append("")
         # Population list
-        pop_names = ", ".join(
-            f"``{p.name}``" for p in model.populations
-        )
+        pop_names = ", ".join(f"``{p.name}``" for p in model.populations)
         lines.append(f"Populations: {pop_names}")
         lines.append("")
         if model.long_description and model.long_description.strip():
@@ -133,7 +131,6 @@ class SpeciesCatalogDirective(Directive):
             return [error]
 
         # Parse the generated rst into docutils nodes
-        rst_text = "\n".join(rst_lines)
         string_list = StringList(rst_lines, source="speciescatalog")
         node = nodes.section()
         node.document = self.state.document
@@ -144,7 +141,8 @@ class SpeciesCatalogDirective(Directive):
 def _build_all_models_rst():
     """Build rst content for the "All demographic models" page."""
     lines = [
-        "This page lists every demographic model in the catalog. Use the links to jump to the full description in the :doc:`Catalog <catalog>`.",
+        "This page lists every demographic model in the catalog. Use the links to "
+        "jump to the full description in the :doc:`Catalog <catalog>`.",
         "",
         ".. list-table:: All demographic models",
         "   :header-rows: 1",
@@ -172,7 +170,7 @@ def _build_all_models_rst():
 
 
 class AllModelsDirective(Directive):
-    """Directive that emits a table of all species and demographic models with links to the catalog."""
+    """Emits a table of all demographic models, with links to the catalog."""
 
     required_arguments = 0
     optional_arguments = 0

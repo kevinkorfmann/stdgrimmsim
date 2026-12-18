@@ -35,7 +35,6 @@ def _bavarian_alps_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=42_000, metadata=populations[0].asdict()
@@ -78,7 +77,6 @@ def _bavaria_salzburg_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=42_000, metadata=populations[0].asdict()
@@ -122,7 +120,6 @@ def _alps_tyrol_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=42_000, metadata=populations[0].asdict()

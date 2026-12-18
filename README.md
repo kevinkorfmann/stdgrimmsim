@@ -5,7 +5,6 @@
 [![Python 3.10+](https://img.shields.io/pypi/pyversions/stdgrimmsim?color=5C4A3A)](https://pypi.org/project/stdgrimmsim/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-3C2F2F.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Docs](https://img.shields.io/github/actions/workflow/status/kevinkorfmann/stdgrimmsim/docs.yml?branch=main&label=docs&color=7A6652)](https://stdgrimmsim.readthedocs.io/en/latest/)
-[![codecov](https://img.shields.io/codecov/c/gh/kevinkorfmann/stdgrimmsim?color=4A3C2A)](https://codecov.io/gh/kevinkorfmann/stdgrimmsim)
 [![tests](https://img.shields.io/github/actions/workflow/status/kevinkorfmann/stdgrimmsim/tests.yml?branch=main&label=tests)](https://github.com/kevinkorfmann/stdgrimmsim/actions/workflows/tests.yml)
 
 **Install:** `pip install stdgrimmsim` · **Docs:** [stdgrimmsim.readthedocs.io](https://stdgrimmsim.readthedocs.io/en/latest/)
@@ -182,19 +181,17 @@ pip install -e .
 
 ### SLiM engine (optional)
 
-To run simulations with **SLiM** instead of msprime, install [SLiM](https://messerlab.org/slim/) and ensure `slim` is on your `PATH`. Use **SLiM 3.x**.
+The SLiM engine needs [SLiM](https://messerlab.org/slim/) 5.0 or later (and earlier than 6.0), with `slim` on your `PATH`. The engine option goes before the species, and forwards-time simulations of large populations need a scaling factor:
 
 ```bash
-stdgrimmsim ZweBerg -d BlackForest_1D12 -e slim -o dwarves.trees -L 10000 BlackForest:10
+stdgrimmsim -e slim --slim-scaling-factor 200 ZweBerg -d BlackForest_1D12 -L 10000 -o dwarves.trees BlackForest:10
 ```
 
-### Development with uv
+### Development
 
 ```bash
-make install    # editable install + dev/CI dependencies
-make test       # run test suite
-make test-cov   # run tests with coverage
-make quick-sim  # run quick simulation check
+uv sync --all-extras       # or: python -m pip install -e ".[dev,docs]"
+uv run pytest tests
 ```
 
 ## Citation

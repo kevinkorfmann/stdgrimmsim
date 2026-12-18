@@ -1,7 +1,7 @@
 .. stdgrimmsim documentation index file
 
 Welcome to stdgrimmsim
-====================
+======================
 
 **Population genetic simulations for German folklore and mythology.**
 

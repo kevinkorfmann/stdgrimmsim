@@ -390,7 +390,10 @@ class TestMutationRates:
     def test_mutation_rate_warning(self):
         species = stdgrimmsim.get_species("ZweBerg")
         model = copy.deepcopy(species.get_demographic_model("BlackForest_1D12"))
-        # Use contig with different mutation rate so engine warns
+        # The catalog models use the rate of the species; give this one a
+        # rate of its own, and a contig with a different one, so the engine
+        # warns.
+        model.mutation_rate = 2e-8
         contig = species.get_contig("1", mutation_rate=1e-8)
         samples = {"BlackForest": 5}
         for engine in stdgrimmsim.all_engines():
@@ -408,6 +411,7 @@ class TestMutationRates:
     def test_mutation_rate_match(self):
         species = stdgrimmsim.get_species("ZweBerg")
         model = copy.deepcopy(species.get_demographic_model("BlackForest_1D12"))
+        model.mutation_rate = 2e-8
         # Contig with different mutation rate than model
         contig = species.get_contig("1", mutation_rate=1e-8)
         assert model.mutation_rate != contig.mutation_rate
@@ -514,3 +518,15 @@ class TestParameterTables:
                         assert model.generation_time == 1
                     else:
                         assert np.allclose(model.generation_time, generation_time)
+
+
+class TestCatalogMutationRates:
+    def test_models_use_the_rate_of_the_species(self):
+        # A model with a mutation rate of its own overrides the rate of the
+        # species on the command line. These models are fiction and were not
+        # fitted with any rate, so none of them may do that: up to 0.1 they
+        # all did, with rates that were up to 36 times those of the species.
+        for species in stdgrimmsim.all_species():
+            rates = {c.mutation_rate for c in species.genome.chromosomes}
+            for model in species.demographic_models:
+                assert model.mutation_rate is None or model.mutation_rate in rates

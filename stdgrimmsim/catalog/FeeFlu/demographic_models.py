@@ -37,7 +37,6 @@ def _main_river_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.7e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=55_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _main_moselle_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.7e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=55_000, metadata=populations[0].asdict()
@@ -138,7 +136,6 @@ def _three_tributaries():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.7e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=55_000, metadata=populations[0].asdict()
@@ -192,7 +189,6 @@ def _river_pollution():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.7e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=55_000, metadata=populations[0].asdict()
@@ -244,7 +240,6 @@ def _main_moselle_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.7e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=55_000, metadata=populations[0].asdict()
@@ -301,7 +296,6 @@ def _four_tributaries():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.7e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=55_000, metadata=populations[0].asdict()
@@ -361,7 +355,6 @@ def _spring_flood():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.7e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=55_000, metadata=populations[0].asdict()
@@ -412,7 +405,6 @@ def _fairy_ring_expansion():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.7e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=55_000,

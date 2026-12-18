@@ -34,7 +34,6 @@ def _niflheim_clan():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=3_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _nifl_jotun_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=3_000, metadata=populations[0].asdict()
@@ -132,7 +130,6 @@ def _ragnarok():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=3_000, metadata=populations[0].asdict()
