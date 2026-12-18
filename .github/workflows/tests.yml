@@ -28,7 +28,7 @@ jobs:
       SLIM_VERSION: "5.2"
     steps:
       - name: checkout
-        uses: actions/checkout@v4.2.2
+        uses: actions/checkout@v7
         with:
           # setuptools_scm needs the tags to work out the version.
           fetch-depth: 0
@@ -65,7 +65,7 @@ jobs:
   wheel:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
