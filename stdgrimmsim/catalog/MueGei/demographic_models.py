@@ -34,7 +34,6 @@ def _black_forest_mill():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=40_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _forest_marsh():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=40_000, metadata=populations[0].asdict()
@@ -133,7 +131,6 @@ def _industrial_decline():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=40_000, metadata=populations[0].asdict()

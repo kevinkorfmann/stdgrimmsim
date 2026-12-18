@@ -34,7 +34,6 @@ def _castle_lair():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=8_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _rhine_bavaria_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=8_000, metadata=populations[0].asdict()
@@ -135,7 +133,6 @@ def _dragon_slayer():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=8_000, metadata=populations[0].asdict()

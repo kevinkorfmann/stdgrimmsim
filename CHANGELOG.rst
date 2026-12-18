@@ -1,8 +1,86 @@
---------
-Upcoming
---------
+--------------------
+[0.2.0] - 2026-12-18
+--------------------
 
-*No upcoming changes yet.*
+A maintenance release: bug fixes, a new tutorial, and working tests.
+
+**New features**:
+
+- Prior distributions for the parameters of every species (``stdgrimmsim.get_prior``),
+  for drawing the parameters of training simulations.
+
+**Breaking changes**:
+
+- The mutation and recombination rates of all 32 species are revised, so that the
+  species differ more from each other: mutation rates now range from 5e-10 to 8e-8,
+  where they were all between 1e-8 and 3e-8. Simulations of every species give different
+  amounts of diversity than with 0.1.
+
+- The demographic models no longer have mutation rates of their own; each had a copy of
+  the rate of its species, which on the command line took the place of the rate of the
+  species. Simulations of a model use the mutation rate of the species.
+
+- The SLiM engine requires SLiM 5.0 or later, and earlier than 6.0. The scripts it
+  writes never ran on older versions, although 4.0 was accepted; the version is now
+  checked, with an error that says what is needed.
+
+- The cache directory is set with the ``STDGRIMMSIM_CACHE`` environment variable.
+  ``STDPOPSIM_CACHE``, which was read before, still works if ``STDGRIMMSIM_CACHE`` is
+  not set.
+
+- Python 3.10 or later is required.
+
+**Bug fixes**:
+
+- ``pip install stdgrimmsim`` did not install the ``stdgrimmsim`` command; only ``python
+  -m stdgrimmsim`` worked.
+
+- The SLiM engine failed for every model, with ``KeyError: 'SLiM_mutation_list'``, once
+  pyslim 1.2 was installed. pyslim 1.2 reads the files of the SLiM version after the one
+  that the engine writes scripts for, so pyslim is now required to be earlier than 1.2.
+
+- ``--bibtex`` stopped with an HTTP error, because the citations of the catalog are
+  encyclopedia pages and have no DOI to look up. Their BibTeX entries are now written
+  without the network.
+
+- On the command line, a source that was cited both for a mutation or recombination rate
+  and for something else was left out of the list of citations whenever the rate was
+  overridden by the model. Only the reason is dropped now.
+
+- A SLiM scaling factor that is not a whole number could stop the simulation at the end,
+  when the number of ticks in the metadata was not an integer.
+
+- Links in help texts and warnings pointed to pages that do not exist; they now go to
+  the documentation of ``stdgrimmsim`` and of stdpopsim.
+
+**Documentation**:
+
+- The tutorial is new, and uses the species of this catalog; it was the stdpopsim
+  tutorial for humans, whose commands did not run here. Every command and code block in
+  it has been run.
+
+- The installation page no longer describes a conda package that does not exist, and the
+  development page is about this repository.
+
+- The catalog page listed 14 of the 32 species, so 50 links on the page of all models
+  led nowhere. All species are listed.
+
+- The README said to use SLiM 3 and gave a SLiM command with the engine option in the
+  wrong place.
+
+**Maintenance**:
+
+- The tests of the SLiM engine were never run: they were skipped for every version of
+  SLiM, and were written for the human catalog. They are replaced by tests that run a
+  model of every species with SLiM.
+
+- The tests that were inherited for species that are not in this catalog are removed.
+
+- Continuous integration runs on Linux, macOS and Windows with SLiM 5, builds the
+  package, and tests the built wheel with the newest versions of its dependencies.
+
+- Packaging is in ``pyproject.toml`` only, and the version is found from the release
+  tags.
 
 --------------------
 [0.1.0] - 2026-02-15
@@ -39,6 +117,9 @@ models for beings from German folklore, fairy tales (Grimm), and regional mythol
   catalog is replaced. Demes-based demographic models.
 - Install: ``pip install stdgrimmsim``. Docs: https://stdgrimmsim.readthedocs.io/
   Source: https://github.com/kevinkorfmann/stdgrimmsim
+
+The entries below are the history of stdpopsim, which this package was forked
+from.
 
 --------------------
 [0.3.0] - 2025-03-18

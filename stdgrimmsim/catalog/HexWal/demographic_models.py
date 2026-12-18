@@ -35,7 +35,6 @@ def _brocken_sabbath():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()
@@ -86,7 +85,6 @@ def _brocken_bamberg_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()
@@ -136,7 +134,6 @@ def _witch_trial_purge():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=25_000, metadata=populations[0].asdict()

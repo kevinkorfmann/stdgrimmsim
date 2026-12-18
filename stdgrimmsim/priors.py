@@ -64,8 +64,15 @@ class LogUniformPrior:
 class PriorConfig:
     """Prior configuration for a single species."""
 
-    def __init__(self, species_id, cluster, generation_time, population_size,
-                 mutation_rate, recombination_rate):
+    def __init__(
+        self,
+        species_id,
+        cluster,
+        generation_time,
+        population_size,
+        mutation_rate,
+        recombination_rate,
+    ):
         self.species_id = species_id
         self.cluster = cluster
         self.generation_time = generation_time
@@ -99,8 +106,7 @@ class PriorConfig:
 
     def __repr__(self):
         return (
-            f"PriorConfig(species_id={self.species_id!r}, "
-            f"cluster={self.cluster!r})"
+            f"PriorConfig(species_id={self.species_id!r}, " f"cluster={self.cluster!r})"
         )
 
 
@@ -112,20 +118,44 @@ class PriorConfig:
 
 _CLUSTERS = {
     "A": [
-        "LinDra", "WilJae", "ValKri", "DraFeu",
-        "OstBal", "JotRie", "RueHar", "BasRex",
+        "LinDra",
+        "WilJae",
+        "ValKri",
+        "DraFeu",
+        "OstBal",
+        "JotRie",
+        "RueHar",
+        "BasRex",
     ],
     "B": [
-        "HexWal", "ErlKoe", "LorRhe", "PomBal",
-        "MasLak", "FeeFlu", "NixRhe", "FraHol",
+        "HexWal",
+        "ErlKoe",
+        "LorRhe",
+        "PomBal",
+        "MasLak",
+        "FeeFlu",
+        "NixRhe",
+        "FraHol",
     ],
     "C": [
-        "SaxErz", "SieRab", "MooBay", "MueGei",
-        "RumSti", "ZweBerg", "SchWar", "BerAlp",
+        "SaxErz",
+        "SieRab",
+        "MooBay",
+        "MueGei",
+        "RumSti",
+        "ZweBerg",
+        "SchWar",
+        "BerAlp",
     ],
     "D": [
-        "WerWol", "AscPut", "BreSta", "PukPru",
-        "WolBay", "AlpNac", "HeiCol", "KobHau",
+        "WerWol",
+        "AscPut",
+        "BreSta",
+        "PukPru",
+        "WolBay",
+        "AlpNac",
+        "HeiCol",
+        "KobHau",
     ],
 }
 

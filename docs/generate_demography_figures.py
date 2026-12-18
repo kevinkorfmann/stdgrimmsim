@@ -21,6 +21,7 @@ try:
     import stdgrimmsim
     import demesdraw
     import matplotlib
+
     matplotlib.use("Agg")
 except ImportError as e:
     print("Missing dependency:", e)
@@ -33,7 +34,6 @@ OUT_DIR = Path(__file__).resolve().parent / "_static" / "demography"
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     n_ok = 0
-    n_skip = 0
     n_fail = 0
     for species in stdgrimmsim.all_species():
         species_dir = OUT_DIR / species.id
@@ -46,6 +46,7 @@ def main():
                 fig = ax.get_figure()
                 fig.savefig(png_path, bbox_inches="tight", dpi=100)
                 import matplotlib.pyplot as plt
+
                 plt.close(fig)
                 n_ok += 1
                 print(f"  {species.id}/{model.id}.png")

@@ -217,29 +217,29 @@ class TestEndToEnd:
         assert ts.num_samples == num_samples
 
     def test_homsap_seed(self):
-        cmd = "ZweBerg -c 1 --right 6444417 -s 1234 pop_0:10"
+        cmd = "ZweBerg -c 1 --right 644441 -s 1234 pop_0:10"
         self.verify(cmd, num_samples=20, seed=1234)
 
     def test_homsap_constant(self):
         # No -d: default model uses pop_0
-        cmd = "ZweBerg -c 1 --right 6444417 pop_0:5"
+        cmd = "ZweBerg -c 1 --right 644441 pop_0:5"
         self.verify(cmd, num_samples=10)
 
     def test_tennessen_two_pop_ooa(self):
         # Use two-pop model (HarzBlackForest_2D12) to sample from both populations
-        cmd = "ZweBerg -c 1 --right 6444417 -d HarzBlackForest_2D12 BlackForest:2 Harz:3"
+        cmd = "ZweBerg -c 1 --right 644441 -d HarzBlackForest_2D12 BlackForest:2 Harz:3"
         self.verify(cmd, num_samples=10)
 
     def test_gutenkunst_three_pop_ooa(self):
-        cmd = "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 BlackForest:5"
+        cmd = "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 BlackForest:5"
         self.verify(cmd, num_samples=10)
 
     def test_browning_america(self):
-        cmd = "ZweBerg -c 1 --right 2489564 -d BlackForest_1D12 BlackForest:5"
+        cmd = "ZweBerg -c 1 --right 248956 -d BlackForest_1D12 BlackForest:5"
         self.verify(cmd, num_samples=10)
 
     def test_ragsdale_archaic(self):
-        cmd = "ZweBerg -c 1 --right 2489564 -d BlackForest_1D12 BlackForest:5"
+        cmd = "ZweBerg -c 1 --right 248956 -d BlackForest_1D12 BlackForest:5"
         self.verify(cmd, num_samples=10)
 
     def test_dromel_constant(self):
@@ -621,7 +621,7 @@ class TestWriteBibtex:
             filename = pathlib.Path(tmpdir) / "output.trees"
             bibfile = pathlib.Path(tmpdir) / "bib.bib"
             full_cmd = (
-                f"ZweBerg -c 1 --right 6444417 BlackForest:10 "
+                f"ZweBerg -c 1 --right 644441 BlackForest:10 "
                 f"-o {filename} -d HarzBlackForest_2D12 --seed={seed} "
                 f"--bibtex={bibfile}"
             )
@@ -737,15 +737,15 @@ class TestWriteCitations:
             )
         # Engine citations must appear in output
         for citation in engine.citations:
-            assert citation.author in output or citation.doi in output, (
-                f"engine citation not written for {engine.id}"
-            )
+            assert (
+                citation.author in output or citation.doi in output
+            ), f"engine citation not written for {engine.id}"
             assert str(citation.year) in output
         # Genetic map citations (if any) must appear
         for citation in genetic_map.citations:
-            assert citation.author in output or citation.doi in output, (
-                f"genetic map citation not written for {genetic_map.id}"
-            )
+            assert (
+                citation.author in output or citation.doi in output
+            ), f"genetic map citation not written for {genetic_map.id}"
             assert str(citation.year) in output
         # Model citations: at least "please cite" and model id should be present
         assert "please cite" in output.lower()
@@ -1104,28 +1104,26 @@ class TestSampleCountParser:
     def test_deprecated_positional_samples(self):
         # HarzBlackForest_2D12 has 2 populations: BlackForest, Harz.
         # Deprecated positional args specify haploids (nodes), not individuals.
-        cmd = "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 5"
+        cmd = "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 5"
         self.verify(cmd, num_samples=[5, 0])
-        cmd = "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 5 10"
+        cmd = "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 5 10"
         self.verify(cmd, num_samples=[5, 10])
-        cmd = "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 5 0"
+        cmd = "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 5 0"
         self.verify(cmd, num_samples=[5, 0])
 
     def test_population_sample_pairs(self):
-        cmd = "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 BlackForest:5"
+        cmd = "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 BlackForest:5"
         self.verify(cmd, num_samples=[10, 0])
-        cmd = (
-            "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 Harz:5 BlackForest:10"
-        )
+        cmd = "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 Harz:5 BlackForest:10"
         self.verify(cmd, num_samples=[20, 10])
 
     def test_bad_sample_specification(self):
         for cmd in [
-            "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 5 bad",
-            "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 5 Harz:5",
-            "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 "
+            "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 5 bad",
+            "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 5 Harz:5",
+            "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 "
             "BlackForest:5 very:bad",
-            "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 BlackForest=5",
+            "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 BlackForest=5",
         ]:
             with pytest.raises(
                 ValueError, match="Sample specification must be in the form"
@@ -1134,7 +1132,7 @@ class TestSampleCountParser:
 
     def test_duplicate_sample_specification(self):
         cmd = (
-            "ZweBerg -c 1 --right 2489564 -d HarzBlackForest_2D12 "
+            "ZweBerg -c 1 --right 248956 -d HarzBlackForest_2D12 "
             "BlackForest:5 BlackForest:5"
         )
         with pytest.raises(ValueError, match="specified more than once"):

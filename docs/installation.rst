@@ -4,17 +4,8 @@
 Installation
 ============
 
-You can get started right away, without installing ``stdgrimmsim`` locally, by using the
-`Jupyter Binder <https://mybinder.org/v2/gh/kevinkorfmann/stdgrimmsim/main?filepath=stdgrimmsim_example.ipynb>`_. |binder|
-
-.. |binder| image:: https://mybinder.org/badge_logo.svg
- :target: https://mybinder.org/v2/gh/kevinkorfmann/stdgrimmsim/main?filepath=stdgrimmsim_example.ipynb
-
-
-There are two basic options for installing ``stdgrimmsim`` and its dependencies: either
-using :ref:`sec_installation_conda` or :ref:`sec_installation_pip`.
-We recommend conda for most users (particularly those using OSX or Windows),
-although pip can be more convenient in certain cases.
+``stdgrimmsim`` requires Python 3.10 or later, and is installed from PyPI with
+pip. It is not on conda-forge.
 
 .. _sec_installation_requirements:
 
@@ -22,98 +13,67 @@ although pip can be more convenient in certain cases.
 Requirements
 ************
 
-Library requirements for ``stdgrimmsim`` should be installed automatically when using
-either conda or pip.
-
-``stdgrimmsim`` requires Python 3.10 or later.
-
-
-.. _sec_installation_conda:
-
-*****
-Conda
-*****
-
-Pre-built binary packages for ``stdgrimmsim`` are available through
-`conda <https://conda.io/docs/>`_, and built using `conda-forge <https://conda-forge.org/>`_.
-Packages for recent version of Python are available for Linux, OSX and Windows. Install
-using::
-
-    $ conda install -c conda-forge stdgrimmsim
-
-
-+++++++++++
-Quick Start
-+++++++++++
-
-1. Install ``conda`` using `miniconda <https://conda.io/miniconda.html>`_.
-   Make sure you follow the instructions to fully activate your ``conda``
-   installation!
-2. Set up the `conda-forge channel <https://conda-forge.org/>`_ using
-   ``conda config --add channels conda-forge``.
-3. Install stdgrimmsim: ``conda install stdgrimmsim``.
-4. Try it out: ``stdgrimmsim --version``.
-
-
-There are several different ways to obtain ``conda``. Please see the
-`anaconda installation documentation <https://docs.anaconda.com/anaconda/install/>`_
-for full details.
-
+The Python dependencies (``msprime``, ``tskit``, ``pyslim`` and a few
+others) are installed automatically.
 
 .. _sec_installation_pip:
+.. _sec_installation_conda:
 
 ***
 Pip
 ***
 
-Installing using pip is usually as simple as::
+Install the latest release with::
 
-    $ python -m pip install stdgrimmsim --user
+    $ python -m pip install stdgrimmsim
 
-This will install ``stdgrimmsim`` into your local user Python packages
-(on some systems you will need to use ``python3`` rather than
-``python``). Please see the Python `package installation
-<https://packaging.python.org/tutorials/installing-packages/>`_
-tutorial for more details on the various installation options. In particular,
-we recommend using a `virtual environment
-<https://packaging.python.org/tutorials/installing-packages/#creating-virtual-environments>`_
-to improve reproducibility.
+or, for the development version, clone the
+`repository <https://github.com/kevinkorfmann/stdgrimmsim>`__ and run
+``python -m pip install .`` from its root.
 
-It may also be necessary to update your PATH to run the command
-line interface. See `here
-<https://packaging.python.org/tutorials/installing-packages/#installing-to-the-user-site>`_
-for details on what this means and how to do it.
+To upgrade an installation to the latest release::
 
-We use `msprime <https://tskit.dev/software/msprime.html>`_ as the
-default simulation engine, which has some system level dependencies
-and requires a functioning compiler. Please see the msprime
-`installation documentation
-<https://tskit.dev/msprime/docs/stable/installation.html>`_ for
-instructions if you encounter errors during installation.
+    $ python -m pip install --upgrade stdgrimmsim
 
 .. _sec_installation_running_cli:
 
-***************
-Running the CLI
-***************
+Then try it out::
 
-After installation is complete it should be possible to run the
-:ref:`command line interface <sec_cli_args>`. This can be done in one
-of two ways:
+    $ stdgrimmsim --version
+    $ stdgrimmsim ZweBerg -d BlackForest_1D12 -L 100000 -o dwarves.trees BlackForest:10
 
-1. The most reliable way is to use ::
+If the ``stdgrimmsim`` command is not on your path, ``python -m stdgrimmsim`` does the
+same thing.
 
-       $ python -m stdgrimmsim
+****
+SLiM
+****
 
-   Once the ``python`` executable is the same one as was used when installing
-   ``conda`` or ``pip``, this is guaranteed to work.
+The default simulation engine, msprime, is installed with the package.
+Forwards-time simulations, and simulations with selection, need
+`SLiM <https://messerlab.org/slim/>`__, which is installed separately.
+``stdgrimmsim`` supports SLiM version 5.0 or later, and earlier than 6.0. It can
+be installed with ``conda install -c conda-forge "slim>=5,<6"``, or built
+from source, as described in the
+`SLiM manual <http://benhaller.com/slim/SLiM_Manual.pdf>`__.
 
-2. It is also possible to run ``stdgrimmsim`` like a regular Unix program
-   using::
+If the ``slim`` program is not on your path, or is a different version, give
+the path to the right one with the ``--slim-path`` option or the ``SLIM``
+environment variable.
 
-    $ stdgrimmsim
+.. note::
 
-   However, this requires that your `PATH <https://en.wikipedia.org/wiki/PATH_(variable)>`_
-   environment variable contains the directory where conda or pip installed the
-   executable. Please see the specific documentation on these methods above for
-   details on how to do this.
+    ``stdgrimmsim`` needs a version of ``pyslim`` earlier than 1.2, which pip
+    takes care of. pyslim 1.2 reads the files of the SLiM version after the
+    one that ``stdgrimmsim`` writes scripts for; with it, releases of ``stdgrimmsim``
+    up to 0.1 fail in the SLiM engine with
+    ``KeyError: 'SLiM_mutation_list'``. Upgrading ``stdgrimmsim`` fixes that.
+
+*****
+Cache
+*****
+
+Downloaded data is kept in a cache directory, which can be changed with the
+``--cache-dir`` option or the ``STDGRIMMSIM_CACHE`` environment variable. The species
+of this catalog have no genetic maps or annotations to download, so the
+cache is only used if you add your own.

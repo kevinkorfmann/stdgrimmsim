@@ -37,7 +37,6 @@ def _rhineland_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=10_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _rhineland_livonian_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=10_000, metadata=populations[0].asdict()
@@ -139,7 +137,6 @@ def _three_werewolf_packs():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=10_000, metadata=populations[0].asdict()
@@ -209,7 +206,6 @@ def _witch_trial_bottleneck():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=10_000, metadata=populations[0].asdict()
@@ -261,7 +257,6 @@ def _rhineland_livonian_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=10_000, metadata=populations[0].asdict()
@@ -323,7 +318,6 @@ def _four_werewolf_packs():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=10_000, metadata=populations[0].asdict()
@@ -379,7 +373,6 @@ def _lycanthrope_recovery():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.3e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=10_000, metadata=populations[0].asdict()

@@ -37,7 +37,6 @@ def _rhine_dragon_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=2_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _rhine_klagenfurt_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=2_000, metadata=populations[0].asdict()
@@ -133,7 +131,6 @@ def _three_dragon_lairs():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=2_000, metadata=populations[0].asdict()
@@ -201,7 +198,6 @@ def _dragon_slayer_bottleneck():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=2_000, metadata=populations[0].asdict()
@@ -256,7 +252,6 @@ def _rhine_klagenfurt_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=2_000, metadata=populations[0].asdict()
@@ -317,7 +312,6 @@ def _four_dragon_lairs():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=2_000, metadata=populations[0].asdict()
@@ -373,7 +367,6 @@ def _near_extinction():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=1.8e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=2_000, metadata=populations[0].asdict()

@@ -13,18 +13,14 @@ Prussia, Saxony, etc.) and to Grimm fairy tales where relevant.
 For a compact list of all 150 models with links into this page, see
 :doc:`All demographic models <all_models>` (also in the sidebar).
 
-Demography schematic diagrams (one per model) are shown below when available.
-To generate them, run from the repo root: ``python docs/generate_demography_figures.py``
-(requires ``demesdraw``; install with ``uv sync --extra docs``).
-
-1. Which **chromosome** (:class:`.Genome` object)?
-2. Which **model of demographic history** (:class:`.DemographicModel` object)?
+A diagram of each model is shown where one has been drawn. They are made by
+``python docs/generate_demography_figures.py``, which needs ``demesdraw``.
 
 Example: simulate mountain dwarf samples under the Black Forest demographic model:
 
 .. code-block:: console
 
-    $ stdgrimmsim ZweBerg -d BlackForest_1D12 -o dwarves.trees -L 100000 BlackForest:10
+    $ stdgrimmsim ZweBerg -d BlackForest_1D12 -L 100000 -o dwarves.trees BlackForest:10
 
 
 .. _fairy-tale-grimm:
@@ -53,6 +49,22 @@ who secretly did the townspeople's work at night, until a tailor's wife spied on
 ranging from helpful household helpers to mischievous mine spirits (Berggeist).
 
 .. speciescatalog:: KobHau
+
+**Rumpelstiltskin** (*Rumpelstilzchen thuringiensis*) — The gold-spinning imp of Grimm KHM 55.
+
+.. speciescatalog:: RumSti
+
+**Seven Ravens** (*Corvus septem ravens*) — The brothers turned into ravens in Grimm KHM 25 (*Die sieben Raben*).
+
+.. speciescatalog:: SieRab
+
+**Cinderella doves** (*Aschenputtel doves*) — The doves of the hazel tree in Grimm KHM 21 (*Aschenputtel*).
+
+.. speciescatalog:: AscPut
+
+**Town Musicians of Bremen** (*Bremer stadtmusikanten*) — The donkey, dog, cat and rooster of Grimm KHM 27.
+
+.. speciescatalog:: BreSta
 
 
 .. _water-river-spirits:
@@ -94,6 +106,10 @@ host of riders that sweeps across the night sky (Grimm, *Deutsche Mythologie*).
 
 .. speciescatalog:: WilJae
 
+**Mill Ghost** (*Muellerin geisterhaft*) — The Mühlengeist that haunts the mills of the Black Forest.
+
+.. speciescatalog:: MueGei
+
 
 .. _mountain-regional-mythology:
 
@@ -107,6 +123,44 @@ Mountain & regional mythology
 **Black Forest spirit** (*Silvani schwarzwaldensis*) — Forest spirits of the Schwarzwald.
 
 .. speciescatalog:: SchWar
+
+**Erzgebirge spirit** (*Bergmann erzgebirgensis*) — The Bergmännlein of the Ore Mountain mines.
+
+.. speciescatalog:: SaxErz
+
+
+.. _regional-spirits:
+
+Regional spirits
+================
+
+**Wolpertinger** (*Wolpertingerus bavarius*) — The hybrid creature of the Bavarian forests.
+
+.. speciescatalog:: WolBay
+
+**Berchta** (*Berchta alpina*) — Berchta or Perchta, the winter figure of Bavaria and the Alps.
+
+.. speciescatalog:: BerAlp
+
+**Moosweib** (*Moosweib bavaricum*) — The moss woman of the Bavarian Forest.
+
+.. speciescatalog:: MooBay
+
+**Puk** (*Puk prussicus*) — The Prussian house spirit.
+
+.. speciescatalog:: PukPru
+
+**East Prussian Baltic spirit** (*Ostpreussius balticus*) — A spirit of the Curonian Spit and the Memelland.
+
+.. speciescatalog:: OstBal
+
+**Masurian lake spirit** (*Masurius lacustris*) — A spirit of the Masurian lakes.
+
+.. speciescatalog:: MasLak
+
+**Pomeranian Baltic spirit** (*Pommersch balticus*) — A spirit of the Pomeranian coast.
+
+.. speciescatalog:: PomBal
 
 
 .. _shape-shifters-beasts:
@@ -124,6 +178,32 @@ legend (Nibelungenlied's Fafnir, Klagenfurt Lindwurm), with long generation
 times and small populations driven near extinction by hero-slaying.
 
 .. speciescatalog:: LinDra
+
+**Firedrake** (*Draco feuerspeiensis*) — The fire-breathing dragon of medieval legend.
+
+.. speciescatalog:: DraFeu
+
+**Basilisk** (*Basiliscus rex*) — The serpent king whose gaze turns to stone.
+
+.. speciescatalog:: BasRex
+
+
+.. _germanic-mythology:
+
+Germanic mythology and later
+============================
+
+**Frost Giant** (*Jotunnus riesensis*) — The Jotun of Germanic mythology.
+
+.. speciescatalog:: JotRie
+
+**Valkyrie** (*Valkyria kriegensis*) — The choosers of the slain.
+
+.. speciescatalog:: ValKri
+
+**Walpurgis Witch** (*Hexara walpurgis*) — The witches who gather on the Brocken on Walpurgis Night.
+
+.. speciescatalog:: HexWal
 
 
 .. _generic-models:

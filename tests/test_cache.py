@@ -37,11 +37,25 @@ class TestSetCacheDir(tests.CacheWritingTest):
     def test_environment_var(self):
         try:
             for test in self.paths:
-                os.environ["STDPOPSIM_CACHE"] = test
+                os.environ["STDGRIMMSIM_CACHE"] = test
                 stdgrimmsim.set_cache_dir()
                 assert stdgrimmsim.get_cache_dir() == pathlib.Path(test)
         finally:
+            os.environ.pop("STDGRIMMSIM_CACHE")
+
+    def test_inherited_environment_var(self):
+        # STDPOPSIM_CACHE was the only name that worked up to 0.1; it is
+        # still read, but our own name takes precedence.
+        try:
+            os.environ["STDPOPSIM_CACHE"] = "/old/path"
+            stdgrimmsim.set_cache_dir()
+            assert stdgrimmsim.get_cache_dir() == pathlib.Path("/old/path")
+            os.environ["STDGRIMMSIM_CACHE"] = "/new/path"
+            stdgrimmsim.set_cache_dir()
+            assert stdgrimmsim.get_cache_dir() == pathlib.Path("/new/path")
+        finally:
             os.environ.pop("STDPOPSIM_CACHE")
+            os.environ.pop("STDGRIMMSIM_CACHE", None)
 
 
 class TestCachedData(tests.CacheWritingTest):

@@ -35,7 +35,6 @@ def _swabian_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=150_000, metadata=populations[0].asdict()
@@ -83,7 +82,6 @@ def _swabian_saxon_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=150_000, metadata=populations[0].asdict()
@@ -136,7 +134,6 @@ def _three_alp_regions():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=150_000, metadata=populations[0].asdict()
@@ -187,7 +184,6 @@ def _nightmare_expansion():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=150_000,
@@ -238,7 +234,6 @@ def _swabian_saxon_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=150_000, metadata=populations[0].asdict()
@@ -297,7 +292,6 @@ def _four_alp_regions():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=150_000, metadata=populations[0].asdict()
@@ -353,7 +347,6 @@ def _sleep_paralysis():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=150_000, metadata=populations[0].asdict()

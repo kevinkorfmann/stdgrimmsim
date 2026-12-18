@@ -37,7 +37,6 @@ def _thuringian_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=30_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _thuringian_baltic_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=30_000, metadata=populations[0].asdict()
@@ -138,7 +136,6 @@ def _three_forest_realms():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=30_000, metadata=populations[0].asdict()
@@ -190,7 +187,6 @@ def _deforestation_decline():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=30_000, metadata=populations[0].asdict()
@@ -242,7 +238,6 @@ def _thuringian_baltic_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=30_000, metadata=populations[0].asdict()
@@ -303,7 +298,6 @@ def _four_forest_domains():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=30_000, metadata=populations[0].asdict()
@@ -363,7 +357,6 @@ def _ancient_woodland():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=30_000, metadata=populations[0].asdict()

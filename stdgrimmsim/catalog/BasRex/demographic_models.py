@@ -34,7 +34,6 @@ def _cologne_den():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=5_000, metadata=populations[0].asdict()
@@ -85,7 +84,6 @@ def _cologne_vienna_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=5_000, metadata=populations[0].asdict()
@@ -135,7 +133,6 @@ def _petrifying_gaze():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.0e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=5_000, metadata=populations[0].asdict()

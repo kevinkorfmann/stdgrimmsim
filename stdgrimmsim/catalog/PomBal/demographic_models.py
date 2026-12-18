@@ -35,7 +35,6 @@ def _usedom_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=36_000, metadata=populations[0].asdict()
@@ -78,7 +77,6 @@ def _usedom_rugen_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=36_000, metadata=populations[0].asdict()
@@ -122,7 +120,6 @@ def _pomerania_three_region():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.6e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=36_000, metadata=populations[0].asdict()

@@ -31,7 +31,6 @@ def _riesengebirge_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=15_000, metadata=populations[0].asdict()
@@ -71,7 +70,6 @@ def _harz_riesen_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=15_000, metadata=populations[0].asdict()
@@ -129,7 +127,6 @@ def _three_mountain_ranges():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=15_000, metadata=populations[0].asdict()
@@ -182,7 +179,6 @@ def _ancient_mountain_spirit():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=15_000,
@@ -229,7 +225,6 @@ def _riesen_harz_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=15_000, metadata=populations[0].asdict()
@@ -289,7 +284,6 @@ def _four_mountain_spirits():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=15_000, metadata=populations[0].asdict()
@@ -346,7 +340,6 @@ def _ice_age_survival():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.2e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=15_000, metadata=populations[0].asdict()

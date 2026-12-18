@@ -32,7 +32,6 @@ def _well_realm_single():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=60_000, metadata=populations[0].asdict()
@@ -75,7 +74,6 @@ def _well_snow_split():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=60_000, metadata=populations[0].asdict()
@@ -131,7 +129,6 @@ def _three_realms():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=60_000, metadata=populations[0].asdict()
@@ -182,7 +179,6 @@ def _well_realm_expansion():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=60_000,
@@ -232,7 +228,6 @@ def _well_snow_im():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=60_000, metadata=populations[0].asdict()
@@ -284,7 +279,6 @@ def _four_realms():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=60_000, metadata=populations[0].asdict()
@@ -337,7 +331,6 @@ def _golden_age():
         populations=populations,
         citations=citations,
         generation_time=_species.generation_time,
-        mutation_rate=2.5e-8,
         population_configurations=[
             msprime.PopulationConfiguration(
                 initial_size=60_000, metadata=populations[0].asdict()
